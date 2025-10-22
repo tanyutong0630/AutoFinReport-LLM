@@ -1,0 +1,24 @@
+{
+  "period": "FY2024",
+  "company": "ExampleCorp",
+  "facts": [
+    {
+      "id": "F001",
+      "name": "Revenues",
+      "value": 350000,
+      "unit": "USD"
+    },
+    {
+      "id": "F002",
+      "name": "CostOfGoodsSold",
+      "value": 210000,
+      "unit": "USD"
+    },
+    {
+      "id": "F003",
+      "name": "OperatingExpenses",
+      "value": 80000,
+      "unit": "USD"
+    }
+  ]
+}

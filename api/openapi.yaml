@@ -1,0 +1,22 @@
+openapi: 3.0.0
+info:
+  title: AutoFinReport-LLM API
+  version: "0.1.0"
+paths:
+  /generate/mdna:
+    post:
+      summary: Generate MD&A draft from facts
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                facts:
+                  type: array
+                  items:
+                    type: object
+      responses:
+        '200':
+          description: MD&A draft

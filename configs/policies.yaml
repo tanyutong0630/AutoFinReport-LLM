@@ -1,0 +1,10 @@
+pii:
+  redact_names: true
+  redact_accounts: true
+claims:
+  require_source_citations: true
+hallucination:
+  require_grounding_ratio: 0.7
+  block_unsupported_numbers: true
+disclaimer:
+  text: "This narrative is AI-assisted and subject to human review."

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "AutoFinReport-LLM"
+message: "If you use this repository, please cite it as below."
+authors:
+  - family-names: "Research"
+    given-names: "Group"
+version: "0.1.0"
+date-released: "2025-10-22"

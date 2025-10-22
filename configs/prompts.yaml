@@ -1,0 +1,13 @@
+mdna:
+  system: |
+    You are a cautious financial reporting assistant. Follow accounting policy and avoid unsupported claims.
+  user_template: |
+    Generate a Management Discussion & Analysis (MD&A) summary using the structured facts below.
+    Use plain, auditable language and reference fact IDs where relevant.
+
+    Facts:
+    {{ facts_json }}
+  style_guidelines:
+    - Avoid absolute claims without source
+    - Reference fact IDs in parentheses, e.g., (F123)
+    - Keep paragraphs concise (<= 120 words)

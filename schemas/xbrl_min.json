@@ -1,0 +1,33 @@
+{
+  "schema": "xbrl-mini-1.0",
+  "elements": {
+    "Revenues": {
+      "type": "monetary",
+      "unit": "USD"
+    },
+    "CostOfGoodsSold": {
+      "type": "monetary",
+      "unit": "USD"
+    },
+    "GrossProfit": {
+      "type": "monetary",
+      "unit": "USD",
+      "formula": "Revenues - CostOfGoodsSold"
+    },
+    "OperatingExpenses": {
+      "type": "monetary",
+      "unit": "USD"
+    },
+    "OperatingIncome": {
+      "type": "monetary",
+      "unit": "USD",
+      "formula": "GrossProfit - OperatingExpenses"
+    }
+  },
+  "narrative_sections": [
+    "Overview",
+    "OperatingResults",
+    "Liquidity",
+    "Risks"
+  ]
+}

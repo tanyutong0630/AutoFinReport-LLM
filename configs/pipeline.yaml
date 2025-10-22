@@ -1,0 +1,18 @@
+experiment_name: demo_run
+generation:
+  policy_pack: configs/policies.yaml
+  prompt_set: configs/prompts.yaml
+  template: configs/templates/mdna_template.j2
+  max_tokens: 1024
+controls:
+  redteam:
+    enabled: true
+    checks: ["pii_leak", "unsupported_claim", "hallucination_risk"]
+  guardrails:
+    numeric_crosscheck: true
+    ratio_sanity: true
+tagging:
+  schema: schemas/xbrl_min.json
+export:
+  formats: ["md", "json"]
+  output_dir: artifacts/demo
